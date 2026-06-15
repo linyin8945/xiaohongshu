@@ -1,0 +1,14 @@
+{
+  "id": "roche-xhs-style",
+  "name": "小红书风格",
+  "version": "1.0.0",
+  "description": "发布图文、点赞评论、Feed流 - 类似小红书的独立社交插件",
+  "author": "linyin8945",
+  "entry": "https://raw.githubusercontent.com/linyin8945/roche-xhs-plugin/main/xhs-style-plugin.js",
+  "hash": "",
+  "permissions": [
+    "storage",
+    "ui",
+    "persona:read"
+  ]
+}
